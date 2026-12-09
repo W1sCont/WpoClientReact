@@ -1,0 +1,201 @@
+.users-section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  color: #f3f4f6;
+}
+
+.users-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #262b38;
+}
+
+.users-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.users-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: #9ca3af;
+}
+
+.add-user-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #6366f1;
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.12s ease;
+}
+
+.add-user-btn:hover {
+  background-color: #4f46e5;
+}
+
+.add-user-btn:active {
+  transform: scale(0.98);
+}
+
+/* Сітка карток */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 18px;
+}
+
+.user-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 14px;
+  background-color: #191d27;
+  border: 1px solid #282e3d;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+  border-color: #434d68;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.36);
+}
+
+/* Верхня частина картки: аватар, ім'я, статус */
+.user-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.user-avatar {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.03em;
+}
+
+.user-main-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.user-fullname {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #f9fafb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-login {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+/* Бейдж статусу */
+.status-pill {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-approved {
+  background-color: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #6ee7b7;
+}
+
+.status-pending {
+  background-color: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #fcd34d;
+}
+
+/* Блок деталей */
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #252b39;
+}
+
+.user-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.88rem;
+}
+
+.detail-label {
+  color: #8b95a7;
+  flex-shrink: 0;
+}
+
+.detail-value {
+  color: #e5e7eb;
+  text-align: right;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.role-badge {
+  padding: 3px 10px;
+  border-radius: 8px;
+  background-color: rgba(99, 102, 241, 0.16);
+  color: #a5b4fc;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Кнопки дій */
+.action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.action-buttons:empty {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .users-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-user-btn {
+    width: 100%;
+  }
+}
